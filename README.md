@@ -1,2 +1,2 @@
 # anadiusremidguidebackup
-a backup of the original anadius's remid cookie guide.
+this backup has preservation and educational purposes only, no copyright infringement intended.
